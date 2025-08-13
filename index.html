@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Dawid Brukarz — Tetris</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+  <img id="bg" src="assets/background.webp" alt="tło">
+  <canvas id="board"></canvas>
+  <div id="hud" class="noselect">
+    <div class="panel"><div class="label">WYNIK</div><div id="score">0</div></div>
+    <div class="panel"><div class="label">LEVEL</div><div id="level">1</div></div>
+    <div class="panel"><div class="label">NASTĘPNY</div><canvas id="next" width="150" height="170"></canvas></div>
+  </div>
+  <div id="touch" class="noselect">
+    <button data-act="left">◀</button>
+    <button data-act="rotate">⟳</button>
+    <button data-act="drop">⤓</button>
+    <button data-act="right">▶</button>
+  </div>
+  <div class="help noselect">PC: ← →, ↓, Z, Spacja, P • Telefon: przyciski, tap=obrót, swipe=lewo/prawo/dół</div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
